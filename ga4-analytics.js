@@ -39,7 +39,7 @@
     // A stored referrer is used only on an actual same-origin document transition.
     const sameSiteRef=document.referrer.startsWith(location.origin+'/');
     send('page_view',{page_referrer:v.prev?.location||((sameSiteRef&&prev.startsWith(archiveRoot))?prev:externalReferrer()),screen_path:v.path,sizeup_product_id:v.p?.id});
-    if(v.p)send('view_item',{sizeup_product_id:v.p.id,items:[pack(v.p)]});
+    if(v.p)send('view_item',{sizeup_product_id:v.p.id,sizeup_purchase_state:v.purchaseState,items:[pack(v.p)]});
     if(v.path==='/items')send('view_item_list',{item_list_id:'catalog',items:v.products.map(pack)});
   }
   function enable(){
@@ -107,7 +107,8 @@
   window.SIZEUP_ANALYTICS=Object.freeze({
     screen(path,p,products=[]){
       if(view?.path===path)return;
-      view={path,p,products,location:pageLocation(path),title:p?p.brand+' / '+p.name:'SIZE UP. · '+(path==='/'?'HOME':path.slice(1).toUpperCase()),prev:view?{location:view.location}:null};
+      const purchaseState=p?(p.sold?'sold_out':document.querySelector('#app a.buy[href]:not(.disabled)')?'buyable':'coming_soon'):undefined;
+      view={path,p,products,purchaseState,location:pageLocation(path),title:p?p.brand+' / '+p.name:'SIZE UP. · '+(path==='/'?'HOME':path.slice(1).toUpperCase()),prev:view?{location:view.location}:null};
       measure(view);
     },
     selection(p){if(view?.path==='/items'||view?.path==='/')send('select_item',{sizeup_product_id:p.id,item_list_id:view.path==='/items'?'catalog':'featured',items:[pack(p)]})},
