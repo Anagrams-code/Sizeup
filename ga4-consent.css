@@ -1,0 +1,7 @@
+.sizeup-analytics-settings[hidden]{display:none!important}
+.sizeup-analytics-settings{position:fixed;z-index:10;right:1rem;bottom:1rem;max-width:min(29rem,calc(100vw - 2rem));max-height:70vh;overflow:auto;padding:1rem;background:#eae5db;color:#393b3a;border:1px solid #aaa8a2;box-shadow:0 6px 20px #0002;font:400 .85rem/1.55 system-ui,sans-serif}
+.sizeup-analytics-settings h2{font-size:1rem;margin:0 0 .4rem}
+.sizeup-analytics-settings p{margin:.4rem 0}
+.sizeup-consent-controls{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem}
+.sizeup-consent-controls button,.sizeup-consent-manage{font:inherit;background:transparent;color:inherit;border:1px solid currentColor;padding:.35rem .6rem;cursor:pointer}
+.sizeup-analytics-settings a{text-decoration:underline}
