@@ -898,3 +898,53 @@ window.SIZEUP_PRODUCTS.unshift({
   "mercari": "",
   "sold": false
 });
+
+window.SIZEUP_PRODUCTS.unshift({
+  "id": "su-0022",
+  "brand": "H BEAUTY&YOUTH",
+  "name": "ウールカシミヤ シャツジャケット ブルー L",
+  "category": "OUTER",
+  "price": 12000,
+  "tagSize": "L",
+  "size": "肩幅56cm／身幅64cm／着丈82cm／袖丈63cm",
+  "measurements": {
+    "shoulder": 56,
+    "bodyWidth": 64,
+    "length": 82,
+    "sleeve": 63
+  },
+  "model": "1211-174-7491",
+  "material": "表地 ウール93％・カシミヤ7％／裏地 キュプラ100％",
+  "color": "ブルー",
+  "description": "鮮やかなブルーに、濃い色のボタンが映える一着。H BEAUTY&YOUTHのシャツジャケットです。表地はウールにカシミヤを混ぜた、毛足のある生地。裏地にはキュプラを使っています。胸の大きなフラップポケットに加えて、両脇にも手を入れられるポケットが付いています。",
+  "selectionReason": "この青を、着丈82cmでたっぷり着る。肩幅56cm、身幅64cm。スウェットの上から羽織っても、腰まわりまでゆったりと包む長さがあります。合わせたいのは、白いクルーネックと黒の太いスラックス。前を開けて白を縦にのぞかせると、ブルーの分量を楽しみながら、全体がすっきりとまとまります。",
+  "condition": "USED。目立った傷や汚れはありません。",
+  "care": "家庭での水洗い、漂白、タンブル乾燥はできません。アイロンは低温で、あて布をお使いください。クリーニングの際は洗濯表示をご確認ください。",
+  "photoNotice": "撮影時の光の当たり方により、ポケットや裏地の接写ではブルーが淡く見えます。色味は正面と背面の写真もあわせてご確認ください。",
+  "image": "assets/su-0022/01.webp",
+  "images": [
+    "assets/su-0022/01.webp",
+    "assets/su-0022/02.webp",
+    "assets/su-0022/03.webp",
+    "assets/su-0022/04.webp",
+    "assets/su-0022/05.webp",
+    "assets/su-0022/06.webp",
+    "assets/su-0022/07.webp",
+    "assets/su-0022/08.webp",
+    "assets/su-0022/09.webp"
+  ],
+  "imageLabels": [
+    "正面と胸のフラップポケット",
+    "背面と裾のカーブ",
+    "袖口のボタンと表地の質感",
+    "脇ポケットの開口部",
+    "裏地と表地の縫い合わせ",
+    "ボタンホールの裏側と縫製",
+    "ブランドタグとサイズ表記 LARGE（UK 38・EU 48・USA 40）",
+    "品番と洗濯表示",
+    "表地と裏地の組成表示"
+  ],
+  "url": "items/h-beauty-youth-wool-cashmere-shirt-jacket-blue-l/",
+  "mercari": "",
+  "sold": false
+});
