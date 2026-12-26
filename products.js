@@ -1087,3 +1087,52 @@ window.SIZEUP_PRODUCTS.unshift({
   "mercari": "",
   "sold": false
 });
+
+window.SIZEUP_PRODUCTS.unshift({
+  "id": "su-0026",
+  "brand": "J.PRESS",
+  "name": "MA-1モチーフ トートバッグ ネイビー",
+  "category": "BAG",
+  "price": 5000,
+  "tagSize": "実寸をご参照ください",
+  "size": "横50cm／縦30cm／マチ13cm",
+  "measurements": {
+    "width": 50,
+    "height": 30,
+    "depth": 13
+  },
+  "model": "MA-1 Inspired Tote Bag",
+  "color": "ネイビー",
+  "description": "荷物はざっくり入れて、鍵はすぐ手元に。J.PRESSのトートは横50cm、縦30cm、マチ13cm。折りたたみ傘や薄手の羽織りはメインに、スマホとパスケースは2つの内ポケットに分けて収納できます。家の鍵は内側のキーリングへ。玄関先では、ストラップをたぐるだけです。",
+  "selectionReason": "外はすっきりとしたネイビー。中には波形のキルティングと無骨な金具。MA-1から着想を得たミリタリーの表情が、バッグを開けるたびにのぞきます。持ち手はアウターの厚みに合わせて長さを調節できます。服が変わっても、荷物が増えても、毎朝つい手が伸びる。そんな使い勝手のよさが選んだ決め手です。",
+  "condition": "USED。目立った傷や汚れはなく、全体的に良好な状態です。",
+  "photoNotice": "内側や金具の接写は、光の当たり方で色が明るく見える箇所があります。表地の色は正面・背面の写真をご参照ください。",
+  "image": "assets/su-0026/01.webp",
+  "images": [
+    "assets/su-0026/01.webp",
+    "assets/su-0026/02.webp",
+    "assets/su-0026/03.webp",
+    "assets/su-0026/04.webp",
+    "assets/su-0026/05.webp",
+    "assets/su-0026/06.webp",
+    "assets/su-0026/07.webp",
+    "assets/su-0026/08.webp",
+    "assets/su-0026/09.webp",
+    "assets/su-0026/10.webp"
+  ],
+  "imageLabels": [
+    "正面と持ち手",
+    "2つの内ポケットとストラップ付きキーリング",
+    "背面",
+    "キルティングの内装と底面",
+    "持ち手の長さを調節する金具",
+    "マチと底の角",
+    "正面のJ.PRESSの刻印と開口部",
+    "内側のストラップと縫製",
+    "キーリングと内装の接写",
+    "内側のJ.PRESSブランドタグ"
+  ],
+  "url": "items/j-press-ma-1-inspired-tote-bag-navy/",
+  "mercari": "",
+  "sold": false
+});
