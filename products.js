@@ -993,3 +993,47 @@ window.SIZEUP_PRODUCTS.unshift({
   "mercari": "",
   "sold": false
 });
+
+window.SIZEUP_PRODUCTS.unshift({
+  "id": "su-0024",
+  "brand": "Knight Tailors Ltd",
+  "name": "リアルムートン ランチコート ブラウン 44",
+  "category": "COAT",
+  "price": 10000,
+  "tagSize": "44インチ（112cm）",
+  "size": "身幅66cm／着丈87cm／袖丈78cm（襟の付け根から袖先まで）／肩幅はラグランスリーブのため計測不可",
+  "measurements": {
+    "bodyWidth": 66,
+    "length": 87,
+    "sleeve": 78,
+    "sleeveFrom": "襟の付け根から袖先まで"
+  },
+  "material": "リアルムートン（羊革・羊毛）",
+  "origin": "ニュージーランド",
+  "color": "ブラウン系",
+  "description": "いつもの白Tに、ムートンを一枚。前を少し開けると、Tシャツの白から襟の生成り、スエードのブラウンへと色がつながります。1990年代頃、ニュージーランドで手仕立てされたKnight Tailors Ltdのランチコート。内側のタグには、仕立てた職人の手書きのサインが残っています。",
+  "selectionReason": "このコートを選んだのは、身幅66cmと着丈87cmのバランス。襟元から袖まで丸く落ちるラグランで、腰まわりまでしっかり隠れる丈。白Tの裾を出したまま、太いネイビーのチノに合わせたい一着です。内側は身頃まで羊毛がびっしり。身幅は平置きで測っているので、厚手の服を重ねる方は毛の厚みも見込んでお選びください。",
+  "condition": "USED。スエード部分に若干の黒ずみがあります。年代を考えると、全体的にきれいな状態です。",
+  "care": "クリーニングは、スエードや革製品の取り扱いに慣れた専門店にご相談ください。",
+  "photoNotice": "撮影時の光の反射で、肩や胸元の一部に虹色の光が写り込んでいます。スエードの色の濃淡は正面と背面の写真でご確認ください。",
+  "image": "assets/su-0024/01.webp",
+  "images": [
+    "assets/su-0024/01.webp",
+    "assets/su-0024/02.webp",
+    "assets/su-0024/03.webp",
+    "assets/su-0024/04.webp",
+    "assets/su-0024/05.webp",
+    "assets/su-0024/06.webp"
+  ],
+  "imageLabels": [
+    "正面と襟のムートン",
+    "前を開いた状態と羊毛の厚み",
+    "背面のラグランスリーブと裾のスリット",
+    "ボタンとスエードの質感",
+    "ブランドタグと職人の手書きサイン",
+    "サイズ表記44インチ・112cmと生産国、お手入れ表示"
+  ],
+  "url": "items/knight-tailors-mouton-ranch-coat-brown-44/",
+  "mercari": "",
+  "sold": false
+});
