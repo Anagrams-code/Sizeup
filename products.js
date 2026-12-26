@@ -1136,3 +1136,50 @@ window.SIZEUP_PRODUCTS.unshift({
   "mercari": "",
   "sold": false
 });
+
+window.SIZEUP_PRODUCTS.unshift({
+  "id": "su-0027",
+  "brand": "STÜSSY",
+  "name": "紺タグ 前V ラグラン コットンニット グレー XL",
+  "category": "KNIT",
+  "price": 6000,
+  "tagSize": "XL",
+  "size": "身幅70cm／着丈68cm／袖丈83cm（襟の付け根から袖先まで）／肩幅はラグランスリーブのため計測不可",
+  "measurements": {
+    "bodyWidth": 70,
+    "length": 68,
+    "sleeve": 83,
+    "sleeveFrom": "襟の付け根から袖先まで"
+  },
+  "material": "コットン100％",
+  "origin": "香港",
+  "color": "グレー",
+  "description": "一見、ヴィンテージのグレースウェット。近くで見ると、首元の小さな三角までリブで編み上げたコットンニットです。身幅はたっぷり70cm、着丈は68cm。胸まわりにゆとりがあり、裾のリブが腰まわりをすっきりとまとめます。襟元には、1990年代から2000年代にかけて見られるSTÜSSYの紺タグが付きます。",
+  "selectionReason": "前Vにラグランスリーブ、脇には幅広のリブ。古いスウェットの好きなところが、そっくりニットになっている。いつもの白Tの上に気軽に着られて、細かな編み目のおかげでどこか上品に見える。そこに惹かれました。太めの濃紺デニムに、足元はローファーで。",
+  "condition": "USED。左袖口に薄いシミ（写真7）、右袖に小さな傷（写真8）があります。",
+  "photoNotice": "接写では光の加減でやや暖色に見えます。全体の色味は正面・背面の写真をご参照ください。",
+  "image": "assets/su-0027/01.webp",
+  "images": [
+    "assets/su-0027/01.webp",
+    "assets/su-0027/02.webp",
+    "assets/su-0027/03.webp",
+    "assets/su-0027/04.webp",
+    "assets/su-0027/05.webp",
+    "assets/su-0027/06.webp",
+    "assets/su-0027/07.webp",
+    "assets/su-0027/08.webp"
+  ],
+  "imageLabels": [
+    "正面と全体のシルエット",
+    "背面とラグランスリーブ",
+    "首元の前Vとリブの編み地",
+    "紺タグとXL・コットン100％・香港製の表記",
+    "脇の幅広いリブ",
+    "裾のロゴタブ",
+    "左袖口の薄いシミ",
+    "右袖の小さな傷"
+  ],
+  "url": "items/stussy-navy-tag-raglan-cotton-knit-grey-xl/",
+  "mercari": "",
+  "sold": false
+});
