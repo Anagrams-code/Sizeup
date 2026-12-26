@@ -851,3 +851,50 @@ window.SIZEUP_PRODUCTS.unshift({
   "mercari": "",
   "sold": false
 });
+
+window.SIZEUP_PRODUCTS.unshift({
+  "id": "su-0021",
+  "brand": "EVCON",
+  "name": "中綿入りコーチジャケット ダークネイビー サイズ3",
+  "category": "OUTER",
+  "price": 10000,
+  "tagSize": "3",
+  "size": "肩幅56cm／身幅69cm／着丈72.5cm／袖丈62.5cm",
+  "measurements": {
+    "shoulder": 56,
+    "bodyWidth": 69,
+    "length": 72.5,
+    "sleeve": 62.5
+  },
+  "model": "203-91401",
+  "material": "表地・中綿 各ポリエステル100％／裏地 綿100％",
+  "origin": "日本",
+  "color": "ダークネイビー",
+  "description": "シャツのような襟に、同色のスナップボタン。光沢を抑えたダークネイビーの生地で仕立てた、EVCONの中綿入りコーチジャケットです。裏地は綿100％。裾の内側に、シルエットを調整できるドローコードが付いています。",
+  "selectionReason": "厚手のフーディを着込める身幅が欲しい。でも、丈は長くしすぎたくない。そんなときに選びたい、身幅69cm、着丈72.5cmの一着です。太いデニムに合わせる日は、裾を少し絞って腰まわりに丸みを。白いシャツの上に羽織る日は、コードを緩めて裾までストンと落とす。同じ身幅で、二つのシルエットを楽しめます。",
+  "condition": "USED。目立った傷や汚れはありません。",
+  "care": "ほかの衣類と分けて単独で洗い、アイロンをかける際はあて布をお使いください。詳しくは洗濯表示をご確認ください。",
+  "photoNotice": "実物はダークネイビーです。撮影時の照明により、部分写真ではグレーや茶色に近く見える箇所があります。",
+  "image": "assets/su-0021/01.webp",
+  "images": [
+    "assets/su-0021/01.webp",
+    "assets/su-0021/02.webp",
+    "assets/su-0021/03.webp",
+    "assets/su-0021/04.webp",
+    "assets/su-0021/05.webp",
+    "assets/su-0021/06.webp",
+    "assets/su-0021/07.webp"
+  ],
+  "imageLabels": [
+    "正面",
+    "背面",
+    "裾のドローコードと裏地",
+    "袖口のスナップボタンと襟",
+    "表地とスナップボタン",
+    "襟元のブランドタグ",
+    "品番・サイズ・組成表示"
+  ],
+  "url": "items/evcon-padded-coach-jacket-dark-navy-3/",
+  "mercari": "",
+  "sold": false
+});
