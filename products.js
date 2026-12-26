@@ -948,3 +948,48 @@ window.SIZEUP_PRODUCTS.unshift({
   "mercari": "",
   "sold": false
 });
+
+window.SIZEUP_PRODUCTS.unshift({
+  "id": "su-0023",
+  "brand": "ONE fifth",
+  "name": "ウール混 スタンドカラーロングコート ブラック サイズ3",
+  "category": "COAT",
+  "price": 8000,
+  "tagSize": "3",
+  "size": "身幅80cm／着丈115cm／袖丈74cm（襟の付け根から袖先まで）／肩幅はラグランスリーブのため計測不可",
+  "measurements": {
+    "bodyWidth": 80,
+    "length": 115,
+    "sleeve": 74,
+    "sleeveFrom": "襟の付け根から袖先まで"
+  },
+  "model": "SERIES: #1 COAT",
+  "material": "ウール90％・ナイロン10％",
+  "origin": "日本",
+  "color": "ブラック",
+  "description": "首元に沿って立ち上がる襟と、前を閉じるとボタンが隠れる比翼仕立て。ONE fifthの日本製ロングコートです。ウールを90％使った黒の生地に、袖口にはボタン留めのタブ、裾の両脇には深いスリット。ユニセックスの一着です。",
+  "selectionReason": "身幅はたっぷり80cm。襟元から袖へと続くラグランのラインと、着丈115cmの縦の落ち感が、このコートを選んだ決め手です。厚手のニットに、色の抜けた太めのデニム。前を閉じて着ても、歩くたびに裾のスリットからデニムの青がのぞきます。",
+  "condition": "USED。目立った傷や汚れはありません。",
+  "care": "ドライクリーニングのみ。",
+  "photoNotice": "光の当たり方により、接写では生地が明るく写っています。色味は正面と背面の写真もあわせてご確認ください。",
+  "image": "assets/su-0023/01.webp",
+  "images": [
+    "assets/su-0023/01.webp",
+    "assets/su-0023/02.webp",
+    "assets/su-0023/03.webp",
+    "assets/su-0023/04.webp",
+    "assets/su-0023/05.webp",
+    "assets/su-0023/06.webp"
+  ],
+  "imageLabels": [
+    "正面とスタンドカラー",
+    "背面と裾のスリット",
+    "ラグランスリーブの切り替えと脇ポケット",
+    "袖口のタブとボタン",
+    "ポケットの内側と生地の質感",
+    "ブランドタグとシリーズ名・組成・お手入れ表示"
+  ],
+  "url": "items/one-fifth-series-1-wool-long-coat-black-3/",
+  "mercari": "",
+  "sold": false
+});
