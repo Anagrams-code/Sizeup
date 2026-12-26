@@ -758,3 +758,55 @@ Object.assign(window.SIZEUP_PRODUCTS.find(p=>p.id==='su-0014'),{mercari:'https:/
 Object.assign(window.SIZEUP_PRODUCTS.find(p=>p.id==='su-0017'),{mercari:'https://jp.mercari.com/item/m21580719349'});
 Object.assign(window.SIZEUP_PRODUCTS.find(p=>p.id==='su-0018'),{mercari:'https://jp.mercari.com/item/m28860851127'});
 ["su-0001","su-0004","su-0008","su-0010","su-0011","su-0012","su-0013","su-0014","su-0015"].forEach(id=>{window.SIZEUP_PRODUCTS.find(p=>p.id===id).sold=true;});
+
+window.SIZEUP_PRODUCTS.unshift({
+  "id": "su-0019",
+  "brand": "UNION LOS ANGELES",
+  "name": "HAYDEN BOMBER オリーブドラブ XL",
+  "category": "OUTER",
+  "price": 15000,
+  "tagSize": "4 / X-LARGE",
+  "size": "肩幅60cm／身幅70cm／着丈73cm／袖丈62cm",
+  "measurements": {
+    "shoulder": 60,
+    "bodyWidth": 70,
+    "length": 73,
+    "sleeve": 62
+  },
+  "model": "WJL-139",
+  "material": "表地 綿66％・ナイロン34％／裏地・中わた 各ポリエステル100％／リブ ポリエステル98％・ポリウレタン2％",
+  "origin": "中国",
+  "color": "OLIVE DRAB（オリーブドラブ）",
+  "description": "身頃から袖へ、オリーブの濃淡が切り替わる。UNION LOS ANGELESがMA-1をベースに仕立てた、HAYDEN BOMBERです。腰の大きなフラップポケットと左袖のユーティリティポケット。ダブルジップを開けると、鮮やかなオレンジの裏地がのぞきます。表地はコットンとナイロンの混紡で、中わたには3M™ シンサレート™を使用しています。",
+  "selectionReason": "身幅70cmに、着丈73cm。肩幅も60cmあり、ゆったりした身頃を裾のリブが引き締めます。この丸みを活かして、白いボタンダウンに太めのグレースラックスを合わせたい。下のジップを少し開けて、シャツの裾をのぞかせる。ミリタリーとトラッドを自分のバランスで着られる、そのゆとりが選んだ理由です。",
+  "condition": "USED。目立った傷や汚れはありません。",
+  "photoNotice": "1・2枚目は実物写真をもとに、背景とハンガーをAIで補正したイメージです。色味や細部、状態は3枚目以降の実物写真でご確認ください。",
+  "image": "assets/su-0019/01.webp",
+  "images": [
+    "assets/su-0019/01.webp",
+    "assets/su-0019/02.webp",
+    "assets/su-0019/03.webp",
+    "assets/su-0019/04.webp",
+    "assets/su-0019/05.webp",
+    "assets/su-0019/06.webp",
+    "assets/su-0019/07.webp",
+    "assets/su-0019/08.webp",
+    "assets/su-0019/09.webp",
+    "assets/su-0019/10.webp"
+  ],
+  "imageLabels": [
+    "正面（AI補正）",
+    "背面（AI補正）",
+    "正面の実物写真",
+    "背面の実物写真",
+    "フロントジップと腰のフラップポケット",
+    "左袖のユーティリティポケット",
+    "ポケット脇のイエローのタブ",
+    "オレンジの裏地と内ポケット",
+    "襟元のブランドタグ",
+    "品番・サイズ・組成と3M シンサレートのタグ"
+  ],
+  "url": "items/union-los-angeles-hayden-bomber-wjl-139-xl/",
+  "mercari": "",
+  "sold": false
+});
