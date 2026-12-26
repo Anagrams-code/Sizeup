@@ -1037,3 +1037,53 @@ window.SIZEUP_PRODUCTS.unshift({
   "mercari": "",
   "sold": false
 });
+
+window.SIZEUP_PRODUCTS.unshift({
+  "id": "su-0025",
+  "brand": "UNUSED",
+  "name": "コットンウール チェックシャツ ネイビー×オレンジ サイズ3",
+  "category": "TOPS",
+  "price": 8000,
+  "tagSize": "3",
+  "size": "肩幅56cm／身幅69cm／着丈84cm／袖丈69cm",
+  "measurements": {
+    "shoulder": 56,
+    "bodyWidth": 69,
+    "length": 84,
+    "sleeve": 69
+  },
+  "model": "US1852",
+  "material": "コットン76％・ウール14％・ナイロン10％",
+  "origin": "日本",
+  "color": "ネイビー×オレンジ×ホワイト",
+  "description": "白Tに色の落ちた太めのデニム。そこに、前を開けてばさっと羽織りたいUNUSEDのチェックシャツです。ネイビーに映える大きな格子と、両胸のフラップポケット。身幅はたっぷり69cm。着丈も84cmあり、裾には緩やかなカーブがついています。",
+  "selectionReason": "アメカジらしくラフに着たときにこそ、生地の上質さが引き立つ。そこに惹かれました。ウールを混ぜたコットン地をよく見ると、オレンジの糸がふっくらと浮き上がり、その隣を白い糸がステッチのように走っています。袖口をひと折りするときにも、ふと目がいく織りの美しさです。",
+  "condition": "USED。目立った傷や汚れはありません。",
+  "care": "30℃を上限に洗濯し、日陰でつり干ししてください。漂白剤とタンブル乾燥は避け、アイロンは低温であて布をお使いください。",
+  "image": "assets/su-0025/01.webp",
+  "images": [
+    "assets/su-0025/01.webp",
+    "assets/su-0025/02.webp",
+    "assets/su-0025/03.webp",
+    "assets/su-0025/04.webp",
+    "assets/su-0025/05.webp",
+    "assets/su-0025/06.webp",
+    "assets/su-0025/07.webp",
+    "assets/su-0025/08.webp",
+    "assets/su-0025/09.webp"
+  ],
+  "imageLabels": [
+    "正面と両胸のポケット",
+    "背面と裾のカーブ",
+    "胸のフラップポケットとチェックの柄合わせ",
+    "ボタンと生地の立体的な織り",
+    "襟元のブランドタグ",
+    "サイズ3と組成・洗濯表示",
+    "日本製の表記と予備ボタン",
+    "品番US1852と混用率",
+    "日本語のお手入れ表示"
+  ],
+  "url": "items/unused-us1852-check-shirt-navy-orange-3/",
+  "mercari": "",
+  "sold": false
+});
