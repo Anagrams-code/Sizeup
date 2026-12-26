@@ -780,13 +780,10 @@ window.SIZEUP_PRODUCTS.unshift({
   "description": "身頃から袖へ、オリーブの濃淡が切り替わる。UNION LOS ANGELESがMA-1をベースに仕立てた、HAYDEN BOMBERです。腰の大きなフラップポケットと左袖のユーティリティポケット。ダブルジップを開けると、鮮やかなオレンジの裏地がのぞきます。表地はコットンとナイロンの混紡で、中わたには3M™ シンサレート™を使用しています。",
   "selectionReason": "身幅70cmに、着丈73cm。肩幅も60cmあり、ゆったりした身頃を裾のリブが引き締めます。この丸みを活かして、白いボタンダウンに太めのグレースラックスを合わせたい。下のジップを少し開けて、シャツの裾をのぞかせる。ミリタリーとトラッドを自分のバランスで着られる、そのゆとりが選んだ理由です。",
   "condition": "USED。目立った傷や汚れはありません。",
-  "photoNotice": "1・2枚目は実物写真をもとに、背景とハンガーをAIで補正したイメージです。色味や細部、状態は3枚目以降の実物写真でご確認ください。",
-  "image": "assets/su-0019/01.webp",
+  "image": "assets/su-0019/01-wall.webp",
   "images": [
-    "assets/su-0019/01.webp",
-    "assets/su-0019/02.webp",
-    "assets/su-0019/03.webp",
-    "assets/su-0019/04.webp",
+    "assets/su-0019/01-wall.webp",
+    "assets/su-0019/02-wall.webp",
     "assets/su-0019/05.webp",
     "assets/su-0019/06.webp",
     "assets/su-0019/07.webp",
@@ -795,10 +792,8 @@ window.SIZEUP_PRODUCTS.unshift({
     "assets/su-0019/10.webp"
   ],
   "imageLabels": [
-    "正面（AI補正）",
-    "背面（AI補正）",
-    "正面の実物写真",
-    "背面の実物写真",
+    "正面",
+    "背面",
     "フロントジップと腰のフラップポケット",
     "左袖のユーティリティポケット",
     "ポケット脇のイエローのタブ",
@@ -807,6 +802,52 @@ window.SIZEUP_PRODUCTS.unshift({
     "品番・サイズ・組成と3M シンサレートのタグ"
   ],
   "url": "items/union-los-angeles-hayden-bomber-wjl-139-xl/",
+  "mercari": "",
+  "sold": false
+});
+
+window.SIZEUP_PRODUCTS.unshift({
+  "id": "su-0020",
+  "brand": "MAJESTIC SELECT",
+  "name": "NYロゴ ナイロンスタジャン ネイビー XL",
+  "category": "OUTER",
+  "price": 8000,
+  "tagSize": "XL / 42",
+  "size": "肩幅53cm／身幅63cm／着丈76cm／袖丈70cm",
+  "measurements": {
+    "shoulder": 53,
+    "bodyWidth": 63,
+    "length": 76,
+    "sleeve": 70
+  },
+  "model": "A6-NYM-5520-NVY005-00-XL",
+  "material": "表地・裏地 各ナイロン100％／中わた ポリエステル100％／リブ ポリエステル95％・ポリウレタン5％",
+  "origin": "中国",
+  "color": "ネイビー／ホワイト（裏地はレオパード柄）",
+  "description": "閉じれば、ネイビーに白い「NY」。スナップを外すと、細かなレオパード柄が一面に広がります。MAJESTIC SELECTの中わた入りスタジャンです。光沢のあるナイロンに、襟・袖口・裾のラインリブ。左腕には星条旗、右の袖口には小さなMajesticのワッペンが付きます。",
+  "selectionReason": "スタジャンを着たいけれど、短い丈だと腰まわりが気になる。そんな人に手に取ってほしい一着です。身幅63cmに、着丈は76cm。白いTシャツと太めの色落ちデニムに羽織って、胸元のスナップを二つだけ外す。襟元に少しだけのぞくレオパード柄が、いつもの組み合わせに効きます。",
+  "condition": "USED。目立った傷や汚れはありません。",
+  "photoNotice": "背面の写真は照明で明るく写っています。色味は正面と前を開けた写真もあわせてご確認ください。",
+  "image": "assets/su-0020/01.webp",
+  "images": [
+    "assets/su-0020/01.webp",
+    "assets/su-0020/02.webp",
+    "assets/su-0020/03.webp",
+    "assets/su-0020/04.webp",
+    "assets/su-0020/05.webp",
+    "assets/su-0020/06.webp",
+    "assets/su-0020/07.webp"
+  ],
+  "imageLabels": [
+    "正面と左腕の星条旗ワッペン",
+    "前を開けた状態とレオパード柄の裏地",
+    "背面",
+    "胸のNのアップリケとステッチ",
+    "右袖口のMajesticワッペンとラインリブ",
+    "ブランドタグとサイズ表記 XL／42",
+    "品番・組成・洗濯表示タグ"
+  ],
+  "url": "items/majestic-select-ny-nylon-stadium-jacket-navy-xl/",
   "mercari": "",
   "sold": false
 });
