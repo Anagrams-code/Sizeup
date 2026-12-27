@@ -1183,3 +1183,44 @@ window.SIZEUP_PRODUCTS.unshift({
   "mercari": "",
   "sold": false
 });
+
+window.SIZEUP_PRODUCTS.unshift({
+  "id": "su-0028",
+  "brand": "POLO RALPH LAUREN",
+  "name": "ビッグポニー刺繍 バックパック ネイビー",
+  "category": "BAG",
+  "price": 3000,
+  "tagSize": "ONE SIZE（キッズモデル）",
+  "size": "縦 約42.5cm／幅 約28cm／マチ 約15.5cm",
+  "measurements": {
+    "height": 42.5,
+    "width": 28,
+    "depth": 15.5
+  },
+  "model": "Classic Pony Backpack（950224A）",
+  "material": "ポリエステル100％",
+  "origin": "中国",
+  "color": "ネイビー × レッド",
+  "description": "胸のポニーを、背中に。ネイビーの生地に、赤いビッグポニーの刺繍が映える、キッズラインのバックパックです。幅は約28cmとやや小ぶりで、マチは約15.5cm。読みかけの本や薄手の羽織りはメインに、鍵やイヤホンは正面と両サイドのポケットに。身軽に出かけたい日にちょうどいいサイズです。",
+  "selectionReason": "1980年代のブルックリンで、ポロを自分たちのスタイルにした若者たち。ヒップホップとポロの関係を思うと、おなじみのポニーを背中に大きく背負うのが面白い。ゆったりした白Tに太いデニム、そこにあえて小ぶりなリュック。このバランスが気に入って選びました。",
+  "condition": "USED。角スレなどは見られず、全体的に良好な状態です。",
+  "photoNotice": "内タグには4歳を超えるお子さま向けと記載されています。肩ひもは長さ調節が可能です。大人の方が背負う場合は、キッズモデルのため肩まわりのフィットにご注意ください。",
+  "image": "assets/su-0028/01.webp",
+  "images": [
+    "assets/su-0028/01.webp",
+    "assets/su-0028/02.webp",
+    "assets/su-0028/03.webp",
+    "assets/su-0028/04.webp",
+    "assets/su-0028/05.webp"
+  ],
+  "imageLabels": [
+    "正面と両サイドのポケット",
+    "正面ポケットの赤いビッグポニー刺繍",
+    "背面と長さを調節できる肩ひも",
+    "メイン収納の内側",
+    "品番・素材・対象年齢・生産国の表示"
+  ],
+  "url": "items/polo-ralph-lauren-classic-pony-backpack-navy/",
+  "mercari": "",
+  "sold": false
+});
