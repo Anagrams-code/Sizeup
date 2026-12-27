@@ -999,7 +999,7 @@ window.SIZEUP_PRODUCTS.unshift({
   "brand": "Knight Tailors Ltd",
   "name": "リアルムートン ランチコート ブラウン 44",
   "category": "COAT",
-  "price": 10000,
+  "price": 7000,
   "tagSize": "44インチ（112cm）",
   "size": "身幅66cm／着丈87cm／袖丈78cm（襟の付け根から袖先まで）／肩幅はラグランスリーブのため計測不可",
   "measurements": {
@@ -1035,7 +1035,7 @@ window.SIZEUP_PRODUCTS.unshift({
   ],
   "url": "items/knight-tailors-mouton-ranch-coat-brown-44/",
   "mercari": "",
-  "sold": false
+  "sold": true
 });
 
 window.SIZEUP_PRODUCTS.unshift({
@@ -1181,7 +1181,7 @@ window.SIZEUP_PRODUCTS.unshift({
   ],
   "url": "items/stussy-navy-tag-raglan-cotton-knit-grey-xl/",
   "mercari": "",
-  "sold": false
+  "sold": true
 });
 
 window.SIZEUP_PRODUCTS.unshift({
@@ -1222,7 +1222,7 @@ window.SIZEUP_PRODUCTS.unshift({
   ],
   "url": "items/polo-ralph-lauren-classic-pony-backpack-navy/",
   "mercari": "",
-  "sold": false
+  "sold": true
 });
 
 // BEGIN SIZEUP_MERCARI_SYNC
@@ -1335,11 +1335,11 @@ window.SIZEUP_PRODUCTS.unshift({
   },
   {
     "id": "su-0024",
-    "price": 10000,
+    "price": 7000,
     "originalPrice": 10000,
     "mercari": "https://jp.mercari.com/item/m38360830080",
-    "sold": false,
-    "mercariVerifiedAt": "2026-12-27T01:10:46Z"
+    "sold": true,
+    "mercariVerifiedAt": "2026-12-27T05:12:23Z"
   },
   {
     "id": "su-0025",
@@ -1362,16 +1362,16 @@ window.SIZEUP_PRODUCTS.unshift({
     "price": 6000,
     "originalPrice": 6000,
     "mercari": "https://jp.mercari.com/item/m21355117900",
-    "sold": false,
-    "mercariVerifiedAt": "2026-12-27T01:10:46Z"
+    "sold": true,
+    "mercariVerifiedAt": "2026-12-27T05:12:23Z"
   },
   {
     "id": "su-0028",
     "price": 3000,
     "originalPrice": 3000,
     "mercari": "https://jp.mercari.com/item/m90512703832",
-    "sold": false,
-    "mercariVerifiedAt": "2026-12-27T01:10:46Z"
+    "sold": true,
+    "mercariVerifiedAt": "2026-12-27T05:12:23Z"
   }
 ];
   records.forEach(({ id, ...updates }) => {
