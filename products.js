@@ -1519,8 +1519,8 @@ window.SIZEUP_PRODUCTS.unshift({
     "price": 12000,
     "originalPrice": 12000,
     "mercari": "https://jp.mercari.com/item/m71781680154",
-    "sold": false,
-    "mercariVerifiedAt": "2026-12-27T01:10:46Z"
+    "sold": true,
+    "mercariVerifiedAt": "2026-12-29T20:38:13.000Z"
   },
   {
     "id": "su-0023",
