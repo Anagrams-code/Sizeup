@@ -1569,6 +1569,38 @@ window.SIZEUP_PRODUCTS.unshift({
     "mercari": "https://jp.mercari.com/item/m90512703832",
     "sold": true,
     "mercariVerifiedAt": "2026-12-27T05:12:23Z"
+  },
+  {
+    "id": "su-0029",
+    "price": 8000,
+    "originalPrice": 8000,
+    "mercari": "https://jp.mercari.com/item/m77987815134",
+    "sold": false,
+    "mercariVerifiedAt": "2026-12-29T13:11:51.000Z"
+  },
+  {
+    "id": "su-0030",
+    "price": 8000,
+    "originalPrice": 8000,
+    "mercari": "https://jp.mercari.com/item/m21614277143",
+    "sold": false,
+    "mercariVerifiedAt": "2026-12-29T13:11:51.000Z"
+  },
+  {
+    "id": "su-0031",
+    "price": 8000,
+    "originalPrice": 8000,
+    "mercari": "https://jp.mercari.com/item/m89635563599",
+    "sold": false,
+    "mercariVerifiedAt": "2026-12-29T13:11:51.000Z"
+  },
+  {
+    "id": "su-0032",
+    "price": 3500,
+    "originalPrice": 4000,
+    "mercari": "https://jp.mercari.com/item/m20297999199",
+    "sold": true,
+    "mercariVerifiedAt": "2026-12-29T13:11:51.000Z"
   }
 ];
   records.forEach(({ id, ...updates }) => {
