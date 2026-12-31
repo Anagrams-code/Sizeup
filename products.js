@@ -1428,27 +1428,27 @@ window.SIZEUP_PRODUCTS.unshift({
   const records = [
   {
     "id": "su-0002",
-    "price": 22500,
+    "price": 20000,
     "originalPrice": 25000,
     "mercari": "https://jp.mercari.com/item/m94581537543",
     "sold": false,
-    "mercariVerifiedAt": "2026-12-27T01:10:46Z"
+    "mercariVerifiedAt": "2026-12-31T23:46:25Z"
   },
   {
     "id": "su-0003",
-    "price": 18000,
+    "price": 17000,
     "originalPrice": 20000,
     "mercari": "https://jp.mercari.com/item/m30332835465",
     "sold": false,
-    "mercariVerifiedAt": "2026-12-27T01:10:46Z"
+    "mercariVerifiedAt": "2026-12-31T23:46:25Z"
   },
   {
     "id": "su-0005",
-    "price": 7200,
+    "price": 7000,
     "originalPrice": 8000,
     "mercari": "https://jp.mercari.com/item/m87464806726",
     "sold": false,
-    "mercariVerifiedAt": "2026-12-27T01:10:46Z"
+    "mercariVerifiedAt": "2026-12-31T23:46:25Z"
   },
   {
     "id": "su-0006",
@@ -1460,35 +1460,35 @@ window.SIZEUP_PRODUCTS.unshift({
   },
   {
     "id": "su-0007",
-    "price": 7200,
+    "price": 7000,
     "originalPrice": 8000,
     "mercari": "https://jp.mercari.com/item/m13791126905",
     "sold": false,
-    "mercariVerifiedAt": "2026-12-27T01:10:46Z"
+    "mercariVerifiedAt": "2026-12-31T23:46:25Z"
   },
   {
     "id": "su-0009",
-    "price": 7200,
+    "price": 7000,
     "originalPrice": 8000,
     "mercari": "https://jp.mercari.com/item/m47902570060",
     "sold": false,
-    "mercariVerifiedAt": "2026-12-27T01:10:46Z"
+    "mercariVerifiedAt": "2026-12-31T23:46:25Z"
   },
   {
     "id": "su-0017",
-    "price": 7200,
+    "price": 7000,
     "originalPrice": 8000,
     "mercari": "https://jp.mercari.com/item/m21580719349",
     "sold": false,
-    "mercariVerifiedAt": "2026-12-27T01:10:46Z"
+    "mercariVerifiedAt": "2026-12-31T23:46:25Z"
   },
   {
     "id": "su-0018",
-    "price": 7200,
+    "price": 7000,
     "originalPrice": 8000,
     "mercari": "https://jp.mercari.com/item/m28860851127",
     "sold": false,
-    "mercariVerifiedAt": "2026-12-27T01:10:46Z"
+    "mercariVerifiedAt": "2026-12-31T23:46:25Z"
   },
   {
     "id": "su-0019",
